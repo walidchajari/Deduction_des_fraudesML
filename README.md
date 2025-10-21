@@ -6,7 +6,7 @@
 **Auteur :** Walid Chajari (Great Doun's Workspace)  
 **Résumé :** Application Streamlit permettant de détecter des transactions frauduleuses à partir d'un modèle entraîné (`fraud_detection_model.pkl`). L'interface supporte l'ajout manuel de transactions et l'import CSV.
 
----
+
 
 ## 🚀 Aperçu rapide
 
@@ -25,7 +25,7 @@
   - `oldbalanceDest` — solde d'origine du destinataire (nombre)
   - `newbalanceDest` — nouveau solde du destinataire (nombre)
 
----
+
 
 ## 🧰 Prérequis
 
@@ -41,7 +41,7 @@ Installer les dépendances (exemple) :
 python -m pip install streamlit pandas joblib scikit-learn
 ```
 
----
+
 
 ## 📁 Structure du dépôt (suggestion)
 
@@ -82,7 +82,7 @@ CASH_OUT,700.0,800.0,100.0,0.0,700.0
 
 Puis importez-le via l'option *Upload CSV* dans l'application.
 
----
+
 
 ## 🧾 Résultats & Interprétation
 
@@ -90,7 +90,7 @@ Puis importez-le via l'option *Upload CSV* dans l'application.
   - `⚠️ Frauduleuse` pour les transactions détectées comme fraude (1).
   - `✅ Légitime` pour les transactions non suspectes (0).
 
----
+
 
 ## 🔁 Réentraîner le modèle (guide rapide)
 
@@ -105,7 +105,7 @@ import joblib
 joblib.dump(clf, "fraud_detection_model.pkl")
 ```
 
----
+
 
 ## ✅ Améliorations possibles
 
@@ -114,7 +114,7 @@ joblib.dump(clf, "fraud_detection_model.pkl")
 - Entraînement en ligne et mise à jour du modèle.
 - Ajout d'un pipeline de préprocessing identique à l'entraînement (ex : `ColumnTransformer`) pour éviter les erreurs de format.
 
----
+
 
 ## ⚠️ Remarques de sécurité & éthique
 
@@ -122,16 +122,11 @@ joblib.dump(clf, "fraud_detection_model.pkl")
 - Anonymisez / pseudonymisez les données avant partage.
 - Évaluez le modèle pour éviter les faux positifs coûteux.
 
----
+
 
 ## Licence & Contact
 
 - Licence : à définir (MIT recommandé pour open-source simple).
 - Contact : walidchajari02@gmail.com
 
----
 
-Merci — si tu veux, je peux :
-- Générer automatiquement un `requirements.txt`.
-- Ajouter un `Dockerfile` pour containeriser l'app.
-- Écrire un script de test unitaire pour vérifier le format CSV.
